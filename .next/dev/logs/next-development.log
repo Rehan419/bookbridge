@@ -1,0 +1,44 @@
+[00:00:05.990] Server  LOG      ✓ Ready in 3.8s
+[00:00:15.678] Server  LOG      ○ Compiling / ...
+[00:00:27.641] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:28.160] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:28.160] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:28.160] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765734594352}
+[00:03:23.959] Server  LOG      ✓ Compiled in 314ms
+[00:03:27.800] Server  LOG      ✓ Compiled in 363ms
+[00:03:31.367] Server  LOG      ✓ Compiled in 300ms
+[00:03:32.650] Server  LOG      ✓ Compiled in 158ms
+[00:05:26.544] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/books color: rgb(120, 120, 120) color: inherit {"dp":"/books","o":"http://localhost:3000/books","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765734892710}
+[00:05:28.689] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765734894861}
+[00:06:25.007] Server  LOG      ✓ Compiled in 338ms
+[00:06:26.930] Server  LOG      ✓ Compiled in 396ms
+[00:06:35.284] Server  LOG      ✓ Compiled in 439ms
+[00:06:37.712] Server  LOG      ✓ Compiled in 304ms
+[00:06:45.941] Server  LOG      ✓ Compiled in 233ms
+[00:06:48.003] Server  LOG      ✓ Compiled in 239ms
+[00:06:53.722] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/books color: rgb(120, 120, 120) color: inherit {"dp":"/books","o":"http://localhost:3000/books","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765734979811}
+[00:07:24.385] Server  LOG      ✓ Compiled in 279ms
+[00:07:25.582] Server  LOG      ✓ Compiled in 143ms
+[00:07:28.066] Server  LOG      ✓ Compiled in 194ms
+[00:07:32.430] Server  LOG      ✓ Compiled in 145ms
+[00:07:34.699] Server  LOG      ✓ Compiled in 237ms
+[00:14:25.366] Server  LOG      ✓ Compiled in 562ms
+[00:14:25.851] Browser ERROR   ./app/page.tsx:1:5
+Parsing ecmascript source code failed
+> 1 | git add .
+    |     ^^^
+  2 | "use client"
+  3 |
+  4 | import { Navbar } from "@/components/navbar"
+
+Expected ';', '}' or <eof>
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:14:28.918] Server  LOG      ✓ Compiled in 266ms
